@@ -39,7 +39,7 @@ An end-to-end data engineering project that ingests banking data, refines it thr
 
 A Databricks AI/BI dashboard, built with the help of Genie.
 
-![Monitoring Dashboard](spark_stream_project/images/Monitoring%20Dashboard.png)
+![MonitoringDashboard](spark_stream_project/images/Monitoring_Dashboard.png)
 
 ## Orchestration
 
