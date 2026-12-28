@@ -9,7 +9,7 @@ An end-to-end data engineering project that ingests banking data, refines it thr
 
 ## Architecture
 
-![Architecture](/Workspace/Users/abhirajshri99@gmail.com/MiniBank_Streaming/spark_stream_project/Architecture/Architecture.png)
+![Architecture](spark_stream_project/Architecture/Architecture.png)
 
 ## Data sources
 
@@ -33,13 +33,13 @@ An end-to-end data engineering project that ingests banking data, refines it thr
 
 ## Pipeline
 
-![Pipeline](/Workspace/Users/abhirajshri99@gmail.com/MiniBank_Streaming/spark_stream_project/images/Pipeline_Orchestration.png)
+![Pipeline](spark_stream_project/images/Pipeline_Orchestration.png)
 
 ## Dashboard
 
 A Databricks AI/BI dashboard, built with the help of Genie.
 
-![Monitoring Dashboard](/Workspace/Users/abhirajshri99@gmail.com/MiniBank_Streaming/spark_stream_project/images/Monitoring Dashboard.png)
+![Monitoring Dashboard](spark_stream_project/images/Monitoring Dashboard.png)
 
 ## Orchestration
 
